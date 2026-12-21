@@ -8,7 +8,7 @@ Playwright + TypeScript test suite for a Vendure shop: UI tests against the Next
 
 Everything under `tests/`, `pages/`, `api-clients/`, `fixtures/`, `types/`, `test-data/` and `.github/` is my own work: the test framework, the tests and the CI pipeline.
 
-`storefront/` is **not** my product. It is the open source Vendure Next.js starter (created with `@vendure/create`), kept here only so CI can run the tests against it. My only changes to it are `data-testid` attributes the tests use. The Vendure server is the unmodified starter too.
+`storefront/` is **not** my product. It is the open source Vendure Next.js starter (created with `@vendure/create`), kept here only so CI can run the tests against it. My changes to it are `data-testid` attributes the tests use, plus formatting only in some of the same files (quote style, line breaks). No behaviour is changed. The Vendure server is the unmodified starter too.
 
 ![Playwright report, 68 passed, 0 failed](docs/ci-report.png)
 
